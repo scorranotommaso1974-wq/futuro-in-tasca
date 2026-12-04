@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="La Città dell'Economia: banca digitale a sinistra, hub startup sostenibile con pannelli solari al centro, concept store e-commerce a destra, mobilità sostenibile in primo piano">
+  <defs>
+    <linearGradient id="skyCity" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#BFDDF5"/>
+      <stop offset="70%" stop-color="#E8F3FB"/>
+      <stop offset="100%" stop-color="#F8F5EE"/>
+    </linearGradient>
+    <linearGradient id="glassBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <filter id="sh3" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Sky & Distant Skyline -->
+  <rect width="1200" height="460" fill="url(#skyCity)"/>
+  <circle cx="155" cy="95" r="42" fill="#FDE68A" opacity="0.85"/>
+  <g fill="#D5E5F2">
+    <rect x="20" y="240" width="90" height="220" rx="4"/>
+    <rect x="330" y="210" width="80" height="250" rx="4"/>
+    <rect x="740" y="220" width="95" height="240" rx="4"/>
+    <rect x="1085" y="235" width="95" height="225" rx="4"/>
+  </g>
+
+  <!-- Modern Plaza Ground -->
+  <rect y="455" width="1200" height="220" fill="#E6E1D6"/>
+  <rect y="455" width="1200" height="10" fill="#CBD5E1"/>
+  <!-- Bike Lane -->
+  <rect y="545" width="1200" height="58" fill="#D1EAE0"/>
+  <line x1="0" y1="574" x2="1200" y2="574" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="22 18"/>
+
+  <!-- LANDMARK 1 (LEFT ~18%, 46%): BANCA DIGITALE & FINTECH -->
+  <g filter="url(#sh3)">
+    <rect x="55" y="135" width="275" height="330" rx="12" fill="#1E3A8A"/>
+    <rect x="72" y="155" width="241" height="240" rx="6" fill="url(#glassBlue)"/>
+    <!-- Window Grid -->
+    <g stroke="#DBEAFE" stroke-width="2" opacity="0.55">
+      <line x1="152" y1="155" x2="152" y2="395"/>
+      <line x1="232" y1="155" x2="232" y2="395"/>
+      <line x1="72" y1="215" x2="313" y2="215"/>
+      <line x1="72" y1="275" x2="313" y2="275"/>
+      <line x1="72" y1="335" x2="313" y2="335"/>
+    </g>
+    <!-- Sign -->
+    <rect x="92" y="112" width="200" height="36" rx="8" fill="#0F172A"/>
+    <text x="192" y="135" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="14" fill="#38BDF8" letter-spacing="1.2">FINTECH &amp; BANCA</text>
+    <!-- Entrance Canopy -->
+    <rect x="122" y="402" width="140" height="63" rx="4" fill="#BFDBFE" stroke="#1E3A8A" stroke-width="3"/>
+    <line x1="192" y1="402" x2="192" y2="465" stroke="#1E3A8A" stroke-width="3"/>
+  </g>
+
+  <!-- LANDMARK 2 (CENTER ~50%, 45%): ECO-STARTUP HUB & FINANZA ESG -->
+  <g filter="url(#sh3)">
+    <!-- Solar Panels on Roof -->
+    <polygon points="445,148 535,112 570,148" fill="#0284C7" stroke="#0369A1" stroke-width="2"/>
+    <polygon points="555,148 645,112 680,148" fill="#0284C7" stroke="#0369A1" stroke-width="2"/>
+    <!-- Main Timber & Glass Structure -->
+    <rect x="415" y="148" width="350" height="317" rx="14" fill="#F8FAF8" stroke="#CBD5E1" stroke-width="2"/>
+    <!-- Rooftop Garden Bushes -->
+    <circle cx="445" cy="146" r="18" fill="#16A34A"/>
+    <circle cx="472" cy="142" r="22" fill="#22C55E"/>
+    <circle cx="715" cy="144" r="20" fill="#16A34A"/>
+    <circle cx="742" cy="148" r="16" fill="#22C55E"/>
+    <!-- Sign -->
+    <rect x="485" y="168" width="210" height="36" rx="8" fill="#0F766E"/>
+    <text x="590" y="191" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="14" fill="#FFFFFF" letter-spacing="1">GREEN STARTUP HUB</text>
+    <!-- Wide Studio Windows -->
+    <rect x="445" y="222" width="132" height="120" rx="8" fill="#CCFBF1" stroke="#0F766E" stroke-width="2.5"/>
+    <rect x="602" y="222" width="132" height="120" rx="8" fill="#CCFBF1" stroke="#0F766E" stroke-width="2.5"/>
+    <!-- Growth Chart graphic inside window -->
+    <polyline points="465,315 492,292 518,300 555,252" fill="none" stroke="#0F766E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Vertical Green Wall Strip -->
+    <rect x="582" y="222" width="14" height="120" rx="6" fill="#22C55E"/>
+    <!-- Coworking Entrance -->
+    <rect x="530" y="368" width="120" height="97" rx="6" fill="#E0F2FE" stroke="#0F766E" stroke-width="3"/>
+  </g>
+
+  <!-- LANDMARK 3 (RIGHT ~84%, 49%): E-COMMERCE & SMART STORE -->
+  <g filter="url(#sh3)">
+    <rect x="845" y="205" width="290" height="260" rx="12" fill="#FFF7ED" stroke="#FDBA74" stroke-width="2"/>
+    <rect x="875" y="182" width="230" height="36" rx="8" fill="#C2410C"/>
+    <text x="990" y="205" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="14" fill="#FFFFFF" letter-spacing="0.8">E-COMMERCE &amp; STORE</text>
+    <!-- Smart Display Window -->
+    <rect x="872" y="242" width="145" height="145" rx="8" fill="#FFEDD5" stroke="#EA580C" stroke-width="3"/>
+    <!-- Package Boxes & Price Tag -->
+    <rect x="895" y="325" width="46" height="46" rx="4" fill="#D97706"/>
+    <rect x="948" y="335" width="46" height="36" rx="4" fill="#F59E0B"/>
+    <rect x="914" y="274" width="66" height="28" rx="6" fill="#0F172A"/>
+    <text x="947" y="293" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="12" fill="#FDE047">0% TAEG?</text>
+    <!-- Store Door -->
+    <rect x="1038" y="285" width="74" height="180" rx="6" fill="#DBEAFE" stroke="#C2410C" stroke-width="3"/>
+  </g>
+
+  <!-- LANDMARK 4 (FOREGROUND CENTER-RIGHT ~68%, 80%): MOBILITÀ SOSTENIBILE / BIKE SHARING -->
+  <g filter="url(#sh3)" transform="translate(690, 495)">
+    <rect x="0" y="26" width="190" height="14" rx="5" fill="#475569"/>
+    <!-- Two Electric Bikes simplified -->
+    <g transform="translate(22, 0)">
+      <circle cx="18" cy="48" r="18" fill="none" stroke="#0F766E" stroke-width="5"/>
+      <circle cx="68" cy="48" r="18" fill="none" stroke="#0F766E" stroke-width="5"/>
+      <polyline points="18,48 40,22 68,48 44,48 34,12 52,12" fill="none" stroke="#14B8A6" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(106, 0)">
+      <circle cx="18" cy="48" r="18" fill="none" stroke="#1D4ED8" stroke-width="5"/>
+      <circle cx="68" cy="48" r="18" fill="none" stroke="#1D4ED8" stroke-width="5"/>
+      <polyline points="18,48 40,22 68,48 44,48 34,12 52,12" fill="none" stroke="#3B82F6" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- Trees framing the plaza -->
+  <g>
+    <rect x="358" y="395" width="14" height="72" rx="4" fill="#8B5E3C"/>
+    <circle cx="365" cy="370" r="34" fill="#2E8B57"/>
+    <rect x="795" y="395" width="14" height="72" rx="4" fill="#8B5E3C"/>
+    <circle cx="802" cy="370" r="34" fill="#2E8B57"/>
+  </g>
+</svg>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Il Supermercato: reparto frutta e verdura a sinistra, scaffale snack e giochi al centro, cassa con contanti, carta e borsa riutilizzabile a destra">
+  <defs>
+    <linearGradient id="wallMarket" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F4EC"/>
+      <stop offset="100%" stop-color="#ECE6D8"/>
+    </linearGradient>
+    <linearGradient id="floorMarket" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E5DDD0"/>
+      <stop offset="100%" stop-color="#D7CCBA"/>
+    </linearGradient>
+    <filter id="sh2" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#1E293B" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+
+  <!-- Back Wall & Warm Floor -->
+  <rect width="1200" height="450" fill="url(#wallMarket)"/>
+  <rect y="450" width="1200" height="225" fill="url(#floorMarket)"/>
+  <line x1="0" y1="450" x2="1200" y2="450" stroke="#CBBFA9" stroke-width="3"/>
+
+  <!-- Ceiling Lights -->
+  <g>
+    <line x1="230" y1="0" x2="230" y2="62" stroke="#64748B" stroke-width="3"/>
+    <path d="M190 62 L270 62 L255 92 L205 92 Z" fill="#0F766E"/>
+    <ellipse cx="230" cy="92" rx="25" ry="6" fill="#FEF08A"/>
+
+    <line x1="600" y1="0" x2="600" y2="62" stroke="#64748B" stroke-width="3"/>
+    <path d="M560 62 L640 62 L625 92 L575 92 Z" fill="#0F766E"/>
+    <ellipse cx="600" cy="92" rx="25" ry="6" fill="#FEF08A"/>
+
+    <line x1="960" y1="0" x2="960" y2="62" stroke="#64748B" stroke-width="3"/>
+    <path d="M920 62 L1000 62 L985 92 L935 92 Z" fill="#0F766E"/>
+    <ellipse cx="960" cy="92" rx="25" ry="6" fill="#FEF08A"/>
+  </g>
+
+  <!-- Subtle Floor Tiles -->
+  <g stroke="#CFC3AE" stroke-width="1.5" opacity="0.55">
+    <line x1="0" y1="520" x2="1200" y2="520"/>
+    <line x1="0" y1="595" x2="1200" y2="595"/>
+    <line x1="250" y1="450" x2="190" y2="675"/>
+    <line x1="600" y1="450" x2="600" y2="675"/>
+    <line x1="950" y1="450" x2="1010" y2="675"/>
+  </g>
+
+  <!-- LANDMARK 1 (LEFT ~20%, 55%): REPARTO FRUTTA & VERDURA (BISOGNI + KM 0) -->
+  <g filter="url(#sh2)">
+    <!-- Overhead Department Banner -->
+    <rect x="92" y="138" width="236" height="40" rx="10" fill="#15803D"/>
+    <text x="210" y="164" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">FRUTTA E VERDURA</text>
+    <!-- Wooden Stand -->
+    <rect x="64" y="230" width="292" height="255" rx="10" fill="#D4A373" stroke="#9C6644" stroke-width="3"/>
+    <!-- Crates Row 1 -->
+    <rect x="84" y="255" width="118" height="72" rx="6" fill="#B07D52"/>
+    <rect x="218" y="255" width="118" height="72" rx="6" fill="#B07D52"/>
+    <!-- Apples -->
+    <circle cx="110" cy="252" r="14" fill="#DC2626"/>
+    <circle cx="140" cy="248" r="14" fill="#EF4444"/>
+    <circle cx="170" cy="252" r="14" fill="#16A34A"/>
+    <!-- Bananas / Lemons -->
+    <ellipse cx="250" cy="250" rx="18" ry="11" fill="#FACC15"/>
+    <ellipse cx="282" cy="248" rx="18" ry="11" fill="#FDE047"/>
+    <ellipse cx="310" cy="252" rx="15" ry="10" fill="#FACC15"/>
+    <!-- Crates Row 2 -->
+    <rect x="84" y="352" width="118" height="72" rx="6" fill="#B07D52"/>
+    <rect x="218" y="352" width="118" height="72" rx="6" fill="#B07D52"/>
+    <!-- Broccoli / Lettuce -->
+    <circle cx="114" cy="348" r="15" fill="#16A34A"/>
+    <circle cx="144" cy="344" r="16" fill="#22C55E"/>
+    <circle cx="174" cy="348" r="15" fill="#15803D"/>
+    <!-- Carrots / Oranges -->
+    <circle cx="248" cy="348" r="14" fill="#F97316"/>
+    <circle cx="278" cy="346" r="14" fill="#FB923C"/>
+    <circle cx="308" cy="348" r="14" fill="#EA580C"/>
+    <!-- Price Tags -->
+    <rect x="112" y="284" width="60" height="26" rx="4" fill="#FFFBEB"/>
+    <text x="142" y="302" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="13" fill="#1E293B">2,50€</text>
+    <rect x="248" y="284" width="60" height="26" rx="4" fill="#FFFBEB"/>
+    <text x="278" y="302" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="13" fill="#1E293B">1,80€</text>
+  </g>
+
+  <!-- LANDMARK 2 (CENTER ~51%, 52%): SCAFFALE OFFERTE, SNACK E DESIDERI -->
+  <g filter="url(#sh2)">
+    <rect x="485" y="138" width="230" height="40" rx="10" fill="#D97706"/>
+    <text x="600" y="164" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">SNACK &amp; OFFERTE</text>
+    <!-- Metal Shelf Unit -->
+    <rect x="435" y="205" width="330" height="275" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="3"/>
+    <!-- Shelf Dividers -->
+    <rect x="445" y="290" width="310" height="10" fill="#CBD5E1"/>
+    <rect x="445" y="382" width="310" height="10" fill="#CBD5E1"/>
+    <!-- Top Shelf: Cereal & Snacks -->
+    <rect x="468" y="226" width="44" height="64" rx="4" fill="#F59E0B"/>
+    <rect x="524" y="232" width="44" height="58" rx="4" fill="#3B82F6"/>
+    <rect x="580" y="226" width="44" height="64" rx="4" fill="#EF4444"/>
+    <rect x="636" y="236" width="44" height="54" rx="4" fill="#10B981"/>
+    <rect x="692" y="228" width="44" height="62" rx="4" fill="#EC4899"/>
+    <!-- Middle Shelf: Discount Sign & Plush/Game -->
+    <rect x="470" y="316" width="54" height="66" rx="6" fill="#0EA5E9"/>
+    <circle cx="578" cy="348" r="26" fill="#FB923C"/>
+    <circle cx="568" cy="336" r="8" fill="#FDBA74"/>
+    <circle cx="588" cy="336" r="8" fill="#FDBA74"/>
+    <!-- Bright "OFFERTA!" Starburst Tag -->
+    <rect x="632" y="312" width="106" height="42" rx="8" fill="#DC2626"/>
+    <text x="685" y="338" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="14" fill="#FEF08A">-50% OGGI!</text>
+    <!-- Bottom Shelf: Pasta & Water (Needs) -->
+    <rect x="468" y="408" width="50" height="64" rx="4" fill="#1D4ED8"/>
+    <rect x="530" y="408" width="50" height="64" rx="4" fill="#1D4ED8"/>
+    <rect x="610" y="402" width="28" height="70" rx="8" fill="#7DD3FC" stroke="#0284C7" stroke-width="2"/>
+    <rect x="646" y="402" width="28" height="70" rx="8" fill="#7DD3FC" stroke="#0284C7" stroke-width="2"/>
+    <rect x="682" y="402" width="28" height="70" rx="8" fill="#7DD3FC" stroke="#0284C7" stroke-width="2"/>
+  </g>
+
+  <!-- LANDMARK 3 (RIGHT ~84%, 58%): CASSA, RESTO, CARTA & BORSA RIUTILIZZABILE -->
+  <g filter="url(#sh2)">
+    <rect x="875" y="138" width="220" height="40" rx="10" fill="#0F766E"/>
+    <text x="985" y="164" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">CASSA &amp; PAGAMENTO</text>
+    <!-- Checkout Counter -->
+    <rect x="830" y="345" width="320" height="165" rx="12" fill="#0F766E" stroke="#115E59" stroke-width="3"/>
+    <rect x="830" y="345" width="320" height="24" rx="8" fill="#E2E8F0"/>
+    <!-- Conveyor Belt -->
+    <rect x="848" y="352" width="135" height="12" rx="4" fill="#334155"/>
+    <!-- Cash Register Monitor -->
+    <rect x="998" y="258" width="108" height="74" rx="8" fill="#1E293B"/>
+    <rect x="1008" y="268" width="88" height="52" rx="4" fill="#38BDF8"/>
+    <text x="1052" y="300" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="18" fill="#0F172A">12,50€</text>
+    <rect x="1042" y="332" width="20" height="18" fill="#475569"/>
+    <!-- Contactless Card Reader -->
+    <rect x="944" y="294" width="38" height="52" rx="6" fill="#334155"/>
+    <rect x="950" y="302" width="26" height="16" rx="2" fill="#A7F3D0"/>
+    <circle cx="963" cy="332" r="5" fill="#10B981"/>
+    <!-- Reusable Green Tote Bag (Agenda 2030) -->
+    <g transform="translate(868, 465)">
+      <path d="M20 0 Q38 -26 56 0" fill="none" stroke="#15803D" stroke-width="5"/>
+      <rect x="6" y="0" width="64" height="72" rx="8" fill="#22C55E" stroke="#15803D" stroke-width="2"/>
+      <circle cx="38" cy="36" r="14" fill="#DCFCE7"/>
+      <path d="M32 38 Q38 26 45 36 Q38 44 32 38 Z" fill="#15803D"/>
+    </g>
+    <!-- Shopping Cart in foreground left-center -->
+    <g transform="translate(270, 500)">
+      <path d="M12 10 L32 10 L48 72 L126 72 L140 24 L38 24" fill="none" stroke="#475569" stroke-width="5" stroke-linejoin="round"/>
+      <line x1="42" y1="42" x2="134" y2="42" stroke="#64748B" stroke-width="2.5"/>
+      <line x1="46" y1="58" x2="130" y2="58" stroke="#64748B" stroke-width="2.5"/>
+      <circle cx="58" cy="88" r="10" fill="#1E293B"/>
+      <circle cx="116" cy="88" r="10" fill="#1E293B"/>
+    </g>
+  </g>
+</svg>

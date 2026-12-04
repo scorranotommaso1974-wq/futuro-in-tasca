@@ -1,0 +1,288 @@
+.gameContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+.stageBox {
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.6rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.itemShowcase {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.75rem;
+  padding: 1.6rem 1.25rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  border: 1.5px solid var(--border-subtle);
+}
+
+.bigEmoji {
+  font-size: 3.4rem;
+  line-height: 1;
+}
+
+.priceBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3rem 0.85rem;
+  border-radius: var(--radius-pill);
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border-strong);
+  font-weight: 800;
+  font-size: 1rem;
+}
+
+.choiceRow {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.9rem;
+}
+
+.bigChoiceBtn {
+  padding: 1.15rem 1.25rem;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-weight: 800;
+  font-size: 1.05rem;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  transition: transform var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast);
+  min-height: 82px;
+}
+
+.bigChoiceBtn:hover:not(:disabled) {
+  background: var(--bg-subtle);
+  transform: translateY(-2px);
+}
+
+.feedbackBox {
+  padding: 1.05rem 1.2rem;
+  border-radius: var(--radius-md);
+  border: 1.5px solid transparent;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.feedbackSuccess {
+  background: var(--success-bg);
+  border-color: var(--success-border);
+  color: var(--success-text);
+}
+
+.feedbackWarn {
+  background: var(--warning-bg);
+  border-color: var(--warning-border);
+  color: var(--warning-text);
+}
+
+/* Euro Coins & Banknotes */
+.walletGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.euroCoin {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: 3px solid #b45309;
+  background: linear-gradient(135deg, #fde68a, #f59e0b);
+  color: #451a03;
+  font-weight: 800;
+  font-size: 1rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast);
+}
+
+.euroCoin:hover {
+  transform: translateY(-2px);
+}
+
+.euroNote {
+  min-width: 96px;
+  height: 58px;
+  border-radius: 10px;
+  border: 2.5px solid rgba(15, 23, 42, 0.2);
+  font-weight: 800;
+  font-size: 1.05rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0.85rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast);
+}
+
+.euroNote:hover {
+  transform: translateY(-2px);
+}
+
+.trayBox {
+  padding: 1.1rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  border: 2px dashed var(--border-strong);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Three Jars */
+.jarsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.jarCard {
+  padding: 1.15rem;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border-subtle);
+  background: var(--bg-subtle);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  text-align: center;
+}
+
+.jarVisual {
+  width: 92px;
+  height: 118px;
+  border-radius: 18px 18px 24px 24px;
+  border: 3px solid var(--border-strong);
+  background: var(--bg-surface);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+}
+
+.jarFill {
+  width: 100%;
+  transition: height var(--transition-med);
+}
+
+/* Scam Message Frame */
+.messageFrame {
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-subtle);
+  overflow: hidden;
+}
+
+.messageHeader {
+  padding: 0.85rem 1.15rem;
+  background: var(--bg-muted);
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.86rem;
+}
+
+.messageBody {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+/* Teen Simulators */
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 0.85rem;
+}
+
+.kpiCard {
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  border: 1.5px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.kpiLabel {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.kpiValue {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.sliderRow {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.sliderHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  font-weight: 700;
+  font-size: 0.94rem;
+}
+
+.rangeInput {
+  width: 100%;
+  accent-color: var(--teen-primary);
+  height: 8px;
+  cursor: pointer;
+}
+
+.summaryBanner {
+  padding: 1.75rem;
+  border-radius: var(--radius-lg);
+  background: var(--success-bg);
+  border: 2px solid var(--success-border);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+@media (max-width: 720px) {
+  .choiceRow,
+  .jarsGrid {
+    grid-template-columns: 1fr;
+  }
+}

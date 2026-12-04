@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="La Piazza del Quartiere: bottega alimentare a sinistra, sportello bancomat al centro-sinistra, libreria a destra, fermata autobus e raccolta differenziata in primo piano">
+  <defs>
+    <linearGradient id="skyPiazza" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CBE8F6"/>
+      <stop offset="65%" stop-color="#EAF5FA"/>
+      <stop offset="100%" stop-color="#FBF6EA"/>
+    </linearGradient>
+    <linearGradient id="piazzaGround" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E9DFCE"/>
+      <stop offset="100%" stop-color="#DDD0BA"/>
+    </linearGradient>
+    <linearGradient id="roadGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#B8C4D4"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#1E293B" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+
+  <!-- Sky & Sun -->
+  <rect width="1200" height="445" fill="url(#skyPiazza)"/>
+  <circle cx="1020" cy="95" r="46" fill="#FDE68A" opacity="0.85"/>
+  <circle cx="1020" cy="95" r="64" fill="#FDE68A" opacity="0.28"/>
+
+  <!-- Soft Clouds -->
+  <g fill="#FFFFFF" opacity="0.88">
+    <ellipse cx="210" cy="88" rx="58" ry="22"/>
+    <ellipse cx="248" cy="80" rx="38" ry="24"/>
+    <ellipse cx="176" cy="92" rx="32" ry="18"/>
+    <ellipse cx="670" cy="72" rx="64" ry="20"/>
+    <ellipse cx="712" cy="65" rx="40" ry="22"/>
+    <ellipse cx="630" cy="78" rx="34" ry="16"/>
+  </g>
+
+  <!-- Distant Hills & Trees -->
+  <path d="M0 390 Q240 310 490 365 T960 350 Q1100 335 1200 375 L1200 445 L0 445 Z" fill="#C8DEC8"/>
+  <path d="M0 415 Q320 365 640 395 T1200 390 L1200 445 L0 445 Z" fill="#A9CBA8"/>
+
+  <!-- Piazza Cobblestone Ground -->
+  <rect y="435" width="1200" height="240" fill="url(#piazzaGround)"/>
+  <rect y="435" width="1200" height="12" fill="#D5C6AE"/>
+  <!-- Subtle Piazza Tiles -->
+  <g stroke="#CFC0A7" stroke-width="1.5" opacity="0.55">
+    <line x1="0" y1="490" x2="1200" y2="490"/>
+    <line x1="0" y1="548" x2="1200" y2="548"/>
+    <line x1="0" y1="612" x2="1200" y2="612"/>
+    <line x1="160" y1="447" x2="110" y2="675"/>
+    <line x1="390" y1="447" x2="365" y2="675"/>
+    <line x1="620" y1="447" x2="620" y2="675"/>
+    <line x1="860" y1="447" x2="890" y2="675"/>
+    <line x1="1080" y1="447" x2="1130" y2="675"/>
+  </g>
+
+  <!-- LANDMARK 1 (LEFT ~18%, 52%): BOTTEGA ALIMENTARI & FRUTTA -->
+  <g filter="url(#softShadow)">
+    <!-- Building Body -->
+    <rect x="45" y="185" width="285" height="265" rx="8" fill="#FFF4DE" stroke="#D9C5A0" stroke-width="2"/>
+    <!-- Roof Terracotta -->
+    <polygon points="32,190 188,125 344,190" fill="#D97745" stroke="#B85D30" stroke-width="2"/>
+    <rect x="38" y="185" width="300" height="14" rx="4" fill="#C46636"/>
+    <!-- Upper Windows -->
+    <rect x="85" y="218" width="52" height="58" rx="6" fill="#BFE2F2" stroke="#9C8463" stroke-width="3"/>
+    <line x1="111" y1="218" x2="111" y2="276" stroke="#9C8463" stroke-width="2"/>
+    <rect x="235" y="218" width="52" height="58" rx="6" fill="#BFE2F2" stroke="#9C8463" stroke-width="3"/>
+    <line x1="261" y1="218" x2="261" y2="276" stroke="#9C8463" stroke-width="2"/>
+    <!-- Shop Signboard -->
+    <rect x="122" y="205" width="132" height="32" rx="8" fill="#15803D"/>
+    <text x="188" y="226" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="14" fill="#FFFFFF" letter-spacing="1">BOTTEGA</text>
+    <!-- Striped Awning -->
+    <g>
+      <path d="M55 292 L320 292 L334 328 L41 328 Z" fill="#16A34A"/>
+      <polygon points="82,292 110,292 104,328 72,328" fill="#FEF9C3"/>
+      <polygon points="138,292 166,292 164,328 134,328" fill="#FEF9C3"/>
+      <polygon points="194,292 222,292 224,328 194,328" fill="#FEF9C3"/>
+      <polygon points="250,292 278,292 284,328 254,328" fill="#FEF9C3"/>
+    </g>
+    <!-- Shop Door & Window -->
+    <rect x="74" y="328" width="84" height="122" rx="4" fill="#DDF3FC" stroke="#785A3D" stroke-width="3"/>
+    <rect x="176" y="336" width="128" height="82" rx="4" fill="#DDF3FC" stroke="#785A3D" stroke-width="3"/>
+    <!-- Fruit Crates in front -->
+    <rect x="166" y="405" width="68" height="45" rx="4" fill="#C68B59" stroke="#8C5B32" stroke-width="2"/>
+    <rect x="242" y="405" width="68" height="45" rx="4" fill="#C68B59" stroke="#8C5B32" stroke-width="2"/>
+    <!-- Apples & Oranges -->
+    <circle cx="182" cy="402" r="10" fill="#EF4444"/>
+    <circle cx="200" cy="400" r="10" fill="#DC2626"/>
+    <circle cx="218" cy="402" r="10" fill="#EF4444"/>
+    <circle cx="258" cy="402" r="10" fill="#F97316"/>
+    <circle cx="276" cy="399" r="10" fill="#FB923C"/>
+    <circle cx="294" cy="402" r="10" fill="#F59E0B"/>
+    <!-- Price Tag Icon -->
+    <rect x="184" y="418" width="32" height="18" rx="3" fill="#FFFBEB"/>
+    <text x="200" y="431" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="11" fill="#1E293B">2€</text>
+    <rect x="260" y="418" width="32" height="18" rx="3" fill="#FFFBEB"/>
+    <text x="276" y="431" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="11" fill="#1E293B">3€</text>
+  </g>
+
+  <!-- LANDMARK 2 (CENTER-LEFT ~45%, 48%): BANCA & SPORTELLO BANCOMAT -->
+  <g filter="url(#softShadow)">
+    <rect x="390" y="155" width="285" height="295" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/>
+    <!-- Classical Pediment -->
+    <polygon points="376,160 532,96 688,160" fill="#3B6E8C" stroke="#285069" stroke-width="2"/>
+    <rect x="382" y="155" width="300" height="18" rx="3" fill="#2B5670"/>
+    <!-- Sign -->
+    <rect x="458" y="185" width="148" height="32" rx="6" fill="#1D4ED8"/>
+    <text x="532" y="206" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="14" fill="#FFFFFF" letter-spacing="1.2">BANCA</text>
+    <!-- Pillars -->
+    <rect x="412" y="232" width="22" height="218" fill="#E2E8F0" stroke="#CBD5E1"/>
+    <rect x="630" y="232" width="22" height="218" fill="#E2E8F0" stroke="#CBD5E1"/>
+    <!-- Main Entrance Door -->
+    <rect x="456" y="295" width="76" height="155" rx="4" fill="#BFDBFE" stroke="#475569" stroke-width="3"/>
+    <line x1="494" y1="295" x2="494" y2="450" stroke="#475569" stroke-width="2"/>
+    <!-- ATM / Bancomat Wall Unit -->
+    <rect x="550" y="285" width="68" height="128" rx="8" fill="#1E40AF" stroke="#1E3A8A" stroke-width="2"/>
+    <rect x="560" y="298" width="48" height="36" rx="4" fill="#93C5FD"/>
+    <rect x="560" y="344" width="30" height="22" rx="3" fill="#CBD5E1"/>
+    <rect x="594" y="348" width="14" height="6" rx="2" fill="#38BDF8"/>
+    <rect x="560" y="378" width="48" height="10" rx="2" fill="#0F172A"/>
+    <text x="584" y="278" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="11" fill="#1E40AF">ATM</text>
+  </g>
+
+  <!-- LANDMARK 3 (RIGHT ~76%, 47%): LIBRERIA & GIOCHI -->
+  <g filter="url(#softShadow)">
+    <rect x="745" y="195" width="320" height="255" rx="8" fill="#FCECD8" stroke="#DEB992" stroke-width="2"/>
+    <!-- Roof -->
+    <rect x="734" y="176" width="342" height="24" rx="6" fill="#B45309"/>
+    <!-- Sign -->
+    <rect x="815" y="210" width="180" height="34" rx="8" fill="#D97706"/>
+    <text x="905" y="232" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="14" fill="#FFFFFF" letter-spacing="0.8">LIBRERIA &amp; GIOCHI</text>
+    <!-- Large Display Window -->
+    <rect x="772" y="268" width="165" height="135" rx="8" fill="#E0F2FE" stroke="#92400E" stroke-width="3"/>
+    <!-- Books & Toys in Window -->
+    <rect x="790" y="352" width="18" height="44" rx="2" fill="#EF4444"/>
+    <rect x="810" y="344" width="18" height="52" rx="2" fill="#0EA5E9"/>
+    <rect x="830" y="356" width="18" height="40" rx="2" fill="#10B981"/>
+    <rect x="850" y="348" width="18" height="48" rx="2" fill="#F59E0B"/>
+    <!-- Little Board Game Box & Ball -->
+    <rect x="882" y="362" width="40" height="34" rx="4" fill="#8B5CF6"/>
+    <circle cx="902" cy="340" r="14" fill="#F97316"/>
+    <!-- Door -->
+    <rect x="960" y="295" width="80" height="155" rx="5" fill="#FEF3C7" stroke="#92400E" stroke-width="3"/>
+    <rect x="974" y="312" width="52" height="68" rx="4" fill="#BAE6FD"/>
+    <circle cx="1028" cy="395" r="4" fill="#92400E"/>
+  </g>
+
+  <!-- LANDMARK 4 (FOREGROUND CENTER-LEFT ~31%, 80%): PANCHINA & SALVADANAIO / AMICI -->
+  <g filter="url(#softShadow)">
+    <!-- Cozy Wooden Bench -->
+    <rect x="275" y="512" width="160" height="18" rx="5" fill="#B47B48" stroke="#784E28" stroke-width="2"/>
+    <rect x="275" y="538" width="160" height="16" rx="5" fill="#C78C56" stroke="#784E28" stroke-width="2"/>
+    <rect x="292" y="530" width="10" height="44" fill="#475569"/>
+    <rect x="408" y="530" width="10" height="44" fill="#475569"/>
+    <!-- Backpack on bench -->
+    <rect x="332" y="492" width="44" height="46" rx="12" fill="#0F766E" stroke="#115E59" stroke-width="2"/>
+    <rect x="342" y="514" width="24" height="16" rx="4" fill="#14B8A6"/>
+  </g>
+
+  <!-- LANDMARK 5 (FOREGROUND RIGHT ~84%, 78%): FERMATA AUTOBUS & RACCOLTA DIFFERENZIATA (AGENDA 2030) -->
+  <g filter="url(#softShadow)">
+    <!-- Tree -->
+    <rect x="1102" y="375" width="24" height="125" rx="6" fill="#8B5E3C"/>
+    <circle cx="1114" cy="335" r="56" fill="#4D9A5A"/>
+    <circle cx="1078" cy="365" r="38" fill="#5CB068"/>
+    <circle cx="1148" cy="365" r="36" fill="#3F854C"/>
+
+    <!-- Bus Stop Pole & Sign -->
+    <rect x="920" y="410" width="8" height="158" fill="#475569"/>
+    <rect x="896" y="412" width="56" height="44" rx="8" fill="#0284C7" stroke="#0369A1" stroke-width="2"/>
+    <text x="924" y="439" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="14" fill="#FFFFFF">BUS</text>
+
+    <!-- Recycling Bins (Agenda 2030 SDG 12) -->
+    <rect x="965" y="496" width="38" height="72" rx="6" fill="#2563EB" stroke="#1D4ED8" stroke-width="2"/>
+    <rect x="961" y="488" width="46" height="12" rx="4" fill="#1D4ED8"/>
+    <rect x="1012" y="496" width="38" height="72" rx="6" fill="#EAB308" stroke="#CA8A04" stroke-width="2"/>
+    <rect x="1008" y="488" width="46" height="12" rx="4" fill="#CA8A04"/>
+    <rect x="1059" y="496" width="38" height="72" rx="6" fill="#16A34A" stroke="#15803D" stroke-width="2"/>
+    <rect x="1055" y="488" width="46" height="12" rx="4" fill="#15803D"/>
+    <!-- Recycle triangles simplified -->
+    <circle cx="984" cy="532" r="9" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="14 6"/>
+    <circle cx="1031" cy="532" r="9" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="14 6"/>
+    <circle cx="1078" cy="532" r="9" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="14 6"/>
+  </g>
+
+  <!-- Friendly Trees on far left -->
+  <rect x="10" y="388" width="16" height="82" rx="4" fill="#8B5E3C"/>
+  <circle cx="18" cy="360" r="38" fill="#5CB068"/>
+</svg>
